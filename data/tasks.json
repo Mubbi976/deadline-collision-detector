@@ -1,0 +1,32 @@
+{
+  "daily_study_hours": 1.0,
+  "tasks": [
+    {
+      "task_id": "f91be3e4",
+      "name": "Open Ended Lab",
+      "task_type": "Assignment",
+      "deadline": "2026-12-11 23:59",
+      "estimated_hours": 1.0,
+      "completed": false,
+      "created_at": "2026-12-04 16:11"
+    },
+    {
+      "task_id": "95ed505b",
+      "name": "DSA Quiz",
+      "task_type": "Quiz",
+      "deadline": "2026-12-04 09:59",
+      "estimated_hours": 0.13,
+      "completed": true,
+      "created_at": "2026-12-04 16:14"
+    },
+    {
+      "task_id": "1622b093",
+      "name": "Differential Assignment",
+      "task_type": "Assignment",
+      "deadline": "2026-12-21 23:59",
+      "estimated_hours": 2.0,
+      "completed": false,
+      "created_at": "2026-12-04 16:17"
+    }
+  ]
+}

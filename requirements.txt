@@ -1,0 +1,3 @@
+# Deadline Collision Detector uses only Python 3 built-in standard library modules:
+# tkinter, json, datetime, pathlib, shutil, uuid, math, unittest.
+# No external third-party packages are required.
